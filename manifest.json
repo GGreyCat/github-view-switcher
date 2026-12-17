@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub View Switcher",
+  "version": "1.0",
+  "description": "一键切换 GitHub Raw/Blob 视图（快捷键 Alt+Q）",
+  "icons": {
+    "48": "icons/icon48.png"
+  },
+  "permissions": ["activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "切换 Raw/Blob 视图"
+  },
+  "commands": {
+    "switch-view": {
+      "suggested_key": {
+        "default": "Alt+Q"
+      },
+      "description": "切换当前页面的 Raw/Blob 视图"
+    }
+  },
+  "host_permissions": [
+    "*://github.com/*",
+    "*://raw.githubusercontent.com/*"
+  ]
+}
